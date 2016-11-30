@@ -8,6 +8,8 @@ root@ad2c3ca4037e:~/src/src/niworkflows# pip install -e .
 
 
 Complete command I run to process ds054 with fmriprep using my own local copies of fmriprep and niworkflows code:
+
+
 `
 docker run --rm -v ~/projects/fmriprep:/root/src/fmriprep -v ~/cache/:/root/.cache/ -v ~/datasets/ds054/:/datasets/ds054 -v ~/dataset_processing/ds054_out/:/out/ -v ~/dataset_processing/ds054_work/:/work/ -v ~/projects/niworkflows/:/root/src/src/niworkflows fmriprep "-w /work/ /datasets/ds054 /out/ participant" 
 `
