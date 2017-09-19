@@ -8,5 +8,5 @@
 | antsBrainRegistration.sh | https://github.com/ANTsX/ANTs | https://doi.org/10.1038/sdata.2015.3 |
 | fast | https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST | https://doi.org/10.1109/42.906424 |
 | flirt | https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT | https://doi.org/10.1006/nimg.2002.1132; https://doi.org/10.1006/nimg.2002.1132 |
-| 3dvolreg | https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dvolreg.html | |
+| 3dvolreg | https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dvolreg.html | https://doi.org/10.1006/cbmr.1996.0014 |
 | a/tCompCor | http://nipype.readthedocs.io/en/latest/interfaces/generated/nipype.algorithms.confounds.html#compcor | https://doi.org/10.1016/j.neuroimage.2007.04.042 |
