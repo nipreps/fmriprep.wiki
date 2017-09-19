@@ -1,4 +1,4 @@
-| Tool | Link to code | Citation(s) |
+| Tool | Link (pref. code) | Citation(s) |
 |-----|-----|-----|
 | recon-all | | https://doi.org/10.1006/nimg.1998.0395 |
 | bbregister & BBR | | https://doi.org/10.1016/j.neuroimage.2009.06.060 |
@@ -9,3 +9,4 @@
 | fast | https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST | https://doi.org/10.1109/42.906424 |
 | flirt | https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT | https://doi.org/10.1006/nimg.2002.1132; https://doi.org/10.1006/nimg.2002.1132 |
 | 3dvolreg | https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dvolreg.html | |
+| a/tCompCor | http://nipype.readthedocs.io/en/latest/interfaces/generated/nipype.algorithms.confounds.html#compcor | https://doi.org/10.1016/j.neuroimage.2007.04.042 |
