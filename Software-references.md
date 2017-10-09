@@ -33,6 +33,11 @@
 | nilearn | https://github.com/nilearn/nilearn/ | https://doi.org/10.3389/fninf.2014.00014 |
 | nipype | https://github.com/nipy/nipype/ | https://doi.org/10.5281/zenodo.581704 |
 | convert3d | https://sourceforge.net/projects/c3d/ | |
+| **Graphics**
+| seaborn | https://github.com/mwaskom/seaborn | https://doi.org/10.5281/zenodo.883859
+| matplotlib 2.0.0 | https://github.com/matplotlib/matplotlib | https://doi.org/10.5281/zenodo.248351
+| cwebp | https://developers.google.com/speed/webp/ | https://developers.google.com/speed/webp/docs/webp_study https://developers.google.com/speed/webp/docs/webp_lossless_alpha_study
+| SVGO | https://github.com/svg/svgo | |
 
 Additional references worth considering:
 
