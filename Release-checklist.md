@@ -11,6 +11,7 @@ This checklist assumes release 1.0.0-rc9, which has a co-tag of 0.6.9, which we 
 * [ ] [Co-tag on local repository and push to upstream](#local-tag)
 * [ ] Monitor CircleCI builds. If the Docker pull fails or image is rebuilding more layers than expected, cancel and rebuild.
 * [ ] Verify PyPI releases ([fmriprep](https://pypi.python.org/pypi/fmriprep) and [fmriprep-docker](https://pypi.python.org/pypi/fmriprep-docker)) and [Docker tags](https://hub.docker.com/r/poldracklab/fmriprep/tags/)
+* [ ] [Update](#update-dev-versionchangelog) dev version/changelog
 
 ## Local tag
 
@@ -22,6 +23,29 @@ git checkout 1.0.0-rc9
 git log -n 1  # Verify commit message
 git tag 0.6.9
 git push upstream 0.6.9
+```
+
+## Update dev version/changelog
+
+```Shell
+git fetch upstream
+git checkout upstream/master
+```
+
+Update the dev version in [`fmriprep/info.py`](https://github.com/poldracklab/fmriprep/blob/master/fmriprep/info.py#L8).
+
+Add a new "Next release" entry to the [CHANGES.rst](https://github.com/poldracklab/fmriprep/blob/master/CHANGES.rst):
+
+```Shell
+sed -i '1s/^/Next release\n============\n\n\n/' CHANGES.rst
+```
+
+Commit and push:
+
+```Shell
+git add CHANGES.rst fmriprep/info.git
+git commit -m 'Update dev version, changelog [docs only]'
+git push upstream HEAD:master
 ```
 
 ## Notes on reducing CI usage
