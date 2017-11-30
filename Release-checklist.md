@@ -4,6 +4,7 @@ This checklist assumes release 1.0.0-rc9, which has a co-tag of 0.6.9, which we 
 
 * [ ] Check pins, release niworkflows (and try to urge a new pybids release) if necessary
 * [ ] Full build on master with all features and final pins
+* [ ] Verify http://readthedocs.org/projects/fmriprep/builds/ and check that the latest commit to master matches the latest successful build of RTD.
 * [ ] Verify https://fmriprep.readthedocs.io/en/latest/ builds and looks reasonable
 * [ ] Update changelog with current version and date; use commit message `<verison> Changelog [docs only]`
 * [ ] WAIT for Circle build completes (~20min) to check for any last-minute errors
