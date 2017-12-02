@@ -44,7 +44,7 @@ sed -i '1s/^/Next release\n============\n\n\n/' CHANGES.rst
 Commit and push:
 
 ```Shell
-git add CHANGES.rst fmriprep/info.git
+git add CHANGES.rst fmriprep/info.py
 git commit -m 'Update dev version, changelog [docs only]'
 git push upstream HEAD:master
 ```
