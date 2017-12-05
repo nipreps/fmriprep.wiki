@@ -5,7 +5,7 @@ These ideas come from https://github.com/poldracklab/fmriprep/issues/478 :
 - [ ] Drop some visualizations (maybe we can make aCompCor and its visualization optional?)
 - [ ] Crop some plots (for example FAST)
 - [ ] Split the report into multiple files:
-    * [ ] one per run + one for anat and fieldmaps
+    * [ ] one per run (or session containing functional runs) + one for anat and fieldmaps
     * [x] do not embed svgs (html + many svgs)
 - [ ] Try to improve compression (try [Guetzli](https://research.googleblog.com/2017/03/announcing-guetzli-new-open-source-jpeg.html) for example)
 - [ ] Reduce number of tiles for some plots
