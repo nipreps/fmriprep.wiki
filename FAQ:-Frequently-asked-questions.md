@@ -11,3 +11,7 @@ When using publicly available datasets, an additional concern is that images may
 These images imply an unknown level of preprocessing (e.g. was it already bias-field corrected?), which makes it difficult to decide on best-practices for further processing. Hence, supporting such images was considered very low priority for FMRIPREP. For example, see [#707](https://github.com/poldracklab/fmriprep/issues/707) and an illustration of downstream consequences in [#939](https://github.com/poldracklab/fmriprep/issues/939)).
 
 So for OpenFMRI, we've been excluding these subjects, and for user-supplied data, we would recommend reverting to the original, defaced, T1w images to ensure more uniform preprocessing.
+
+## My FMRIPREP run is hanging...
+
+There is a Python bug that affects FMRIPREP when processes are killed for running out of memory. While we are working on finding a solution that does not run up against this bug, this may take some time. This can be most easily resolved by allocating more memory to the process, if possible. Additionally, consider using the `--low-mem` flag, which will make some memory optimizations at the cost of disk space in the working directory.
