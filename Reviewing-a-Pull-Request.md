@@ -1,4 +1,6 @@
-When reviewing a PR, members of the *fMRIPrep* team are encouraged to use the following template:
+For guidelines on how to review software, please read https://ropensci.org/blog/2016/03/28/software-review/
+
+When reviewing a PR, members of the *fMRIPrep* team are encouraged to use the following template (which is totally inspired by the rOpenSci template, also used by [JOSS](https://joss.theoj.org/about):
 
 ```
 ## PR Review
