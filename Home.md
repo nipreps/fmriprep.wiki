@@ -7,5 +7,5 @@ Please check out [fMRIPrep's paper](https://doi.org/10.1038/s41592-018-0235-4).
 
 ## Resources for developers
 
-  * [FAQ: frequently asked questions](https://github.com/poldracklab/fmriprep/wiki/FAQ:-Frequently-asked-questions)
+  * [FAQ: frequently asked questions](FAQ:-Frequently-asked-questions)
   * [Development Road-map](Development-Roadmap)
