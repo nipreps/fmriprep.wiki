@@ -59,13 +59,15 @@ Try to keep the changes focused.
 It can also be helpful to test your changes locally,
 using an [fMRIPrep development environment][link_devel].
 
-You can build the docs locally executing
+You can build the docs locally executing in your local fMRIPrep folder
 
 ```
 make SPHINXOPTS="-W" -C docs html
 ```
 
-in your local fMRIPrep folder (eg. [Code-Server Development Environment](https://fmriprep.readthedocs.io/en/latest/contributors.html#code-server-development-environment-experimental) has the option of executing terminal commands). This command will go into the `/docs` folder and build standalone docs in your local  `../fmriprep/docs/_build/html/` folder. 
+(eg. [Code-Server Development Environment][link_devel_code_server] has a terminal option to execute commands). 
+
+This command will go into the `/docs` folder and build standalone docs in your local  `../fmriprep/docs/_build/html/` folder. 
 
 Once you are satisfied with your local changes, [add/commit/push them][link_add_commit_push]
 to the branch on your forked repository.
@@ -118,6 +120,7 @@ For example: `DOC: Add one more Q&A to the FAQ`
 [link_stemmrolemodels]: https://github.com/KirstieJane/STEMMRoleModels
 [link_zenodo]: https://github.com/poldracklab/fmriprep/blob/master/.zenodo.json
 [link_devel]: https://fmriprep.readthedocs.io/en/latest/contributors.html
+[link_devel_code_server]: https://fmriprep.readthedocs.io/en/latest/contributors.html#code-server-development-environment-experimental
 
 [enh_ex]: https://github.com/poldracklab/fmriprep/pull/1508
 [fix_ex]: https://github.com/poldracklab/fmriprep/pull/1378
