@@ -37,16 +37,7 @@ git remote add upstream https://github.com/poldracklab/fmriprep.git
 
 Make sure to [keep your fork up to date][link_updateupstreamwiki] with the upstream repository.
 
-**4. Make the changes you've signed-up for in step 1.**
-
-Try to keep the changes focused.
-If you feel tempted to "branch out" then please make a [new branch][link_branches].
-It can also be helpful to test your changes locally,
-using an [fMRIPrep development environment][link_devel].
-Once you are satisfied with your local changes, [add/commit/push them][link_add_commit_push]
-to the branch on your forked repository.
-
-**5. Create a branch where you will be working on.**
+**4. Create a branch where you will be working on.**
 
 It is very important that you create a new branch so you keep your local copy of the
 repository clean at all times.
@@ -60,6 +51,26 @@ Please MAKE SURE THE NEW BRANCH NAME's STARTS WITH `docs/`.
 The new branch names is the argument given right after the `-b` flag.
 Please replace the `a-new-contribution` section of the branch name with
 a more descriptive (and preferably shorter) name.
+
+
+**5. Make the changes you've signed-up for in step 1.**
+
+Try to keep the changes focused.
+It can also be helpful to test your changes locally,
+using an [fMRIPrep development environment][link_devel].
+
+You can build the docs locally executing
+
+```
+make SPHINXOPTS="-W" -C docs html
+```
+
+in your local fMRIPrep folder (eg. [Code-Server Development Environment](https://fmriprep.readthedocs.io/en/latest/contributors.html#code-server-development-environment-experimental) has the option of executing terminal commands). This command will go into the `/docs` folder and build standalone docs in your local  `../fmriprep/docs/_build/html/` folder. 
+
+Once you are satisfied with your local changes, [add/commit/push them][link_add_commit_push]
+to the branch on your forked repository.
+
+
 
 **6. Submit a [pull request][link_pullrequest].**
 
