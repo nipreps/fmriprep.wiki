@@ -25,6 +25,7 @@ Additional acceptable changes within a minor release series:
 1) Improved tests. These often come along with bug fixes, but they can be free-standing improvements to the code base.
 2) Improved documentation. Unless the documentation is of a feature that will not be present in a bug-fix release, this is always welcome.
 3) Updates to the Dockerfile that improve operation for Docker and/or Singularity users, but do not risk behavior change. A good example is including more templates to reduce need for network requests.
+4) Improvements to the `fmriprep-docker` wrapper. As long as a command-line invocation that worked for the previous version continues to work and produce the same Docker command, there's little chance of harm.
 
 ## Mechanics
 
