@@ -24,4 +24,5 @@
 * https://www.ohbmbrainmappingblog.com/blog/open-science-as-social-justice
 * https://team.inria.fr/metamri/metamri-2nd-annual-crn-coding-sprint/
 * https://layerfmri.com/2018/03/23/unwanted-spatial-blurring-during-resampling/
+* https://dartbrains.org/features/notebooks/8_fmriprep_tutorial.html
 
